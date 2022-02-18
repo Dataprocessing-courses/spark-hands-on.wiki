@@ -2,3 +2,14 @@ Welcome to the spark-hands-on wiki!
 
 Spark/Scala topics:
 * [Introduction to Scala](basic-scala.md)
+* [Using spark-shell](spark-shell.md)
+* [Packaging spark job](jar-package.md)
+* [Running spark job](spark-run.md)
+
+Data cleaning:
+* [Date time](date-time.md)
+* [Text encoding)(text-encoding.md)
+* [Missing values](null-values.md)
+
+Data Structure:
+* [Modelling](modeling.md)
