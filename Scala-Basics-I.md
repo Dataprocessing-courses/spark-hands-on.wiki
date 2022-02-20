@@ -171,3 +171,8 @@ try {
   println("I am always called")
 }
 ```
+
+```
+import java.util._
+val attempt = Try(10/0)
+```
