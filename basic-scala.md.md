@@ -28,7 +28,8 @@ String interpolation
 [String interpolation](https://docs.scala-lang.org/overviews/core/string-interpolation.html) is very useful:
 ```
 val name = "John"
-val message = s"hello ${name}"  // this is called string interpolation 
+val message1 = "hello " + name
+val message2 = s"hello ${name}"  // this is called string interpolation 
 ```
 
 # Type 
@@ -52,9 +53,9 @@ val seq: Seq[Int] = Seq(1, 2, 3) // the seq value contains Int values
 val seq: Seq[String] = Seq("A", "B", "C") // the seq value contains String values
 ``` 
 
-It’s very useful to use map function with a meaningfull method:
+It’s very useful to use map function with a meaningful method:
 ```
-def addA(i: Int) = i + "A" // String return type is infered automatically
+def addA(i: Int) = i + "A" // String return type is inferred automatically
 Seq(1, 2, 3).map(addA) // returns a Seq[String]
 ```
 
@@ -71,21 +72,18 @@ To define a simple function:
 def myFunc() = "hello"  // the simplest function
 ```
 
-
-function definition
-
+```
+val f1 = myFunc
+```
 function value
-
-_ for function value
 
 The special character ’_’ can replace the (i: Int) variable:
 ```
-val f = _ * 2
-```
+def f1(i: Int) = i * 2
+val f2 = _ * 2
+``
 
-anonymous function
-
-_ for anonymous function
+Anonymous function
 
 # Regular expression
 
