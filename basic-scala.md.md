@@ -81,7 +81,7 @@ The special character ’_’ can replace the (i: Int) variable:
 ```
 def f1(i: Int) = i * 2
 val f2 = _ * 2
-``
+```
 
 Anonymous function
 
