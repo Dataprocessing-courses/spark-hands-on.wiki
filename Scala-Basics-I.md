@@ -122,7 +122,7 @@ val addF4: (Int, Int) => Int = _ + _
 ```
 val number = 42
 
-if (42 % 2 == 0) {
+if (42 % 2 == 0) {
   "is odd"
 } else {
   "is even"
