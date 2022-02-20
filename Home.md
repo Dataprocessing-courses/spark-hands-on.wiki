@@ -1,7 +1,7 @@
 Welcome to the spark-hands-on wiki!
 
 Learn Scala Basics:
-* Functions and Control Structures [Scala Basics I](scala-basics-I.md)
+* Functions and Control Structures [Scala Basics I](scala-basics-I)
 * Objects and classes [Scala Basics II](scala-basics-II.md)
 * Manipulating arrays [Scala Basics ̤III](scala-basics-III.md)
 * Others [Scala Basics IV](scala-basics-IV.md)
