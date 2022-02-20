@@ -17,7 +17,7 @@ a = 2 // will not work as value cannot be changed
 
 To define a variable whose value can be changed:
 ```
-val b = 1
+var b = 1
 b = 2
 ```
 
