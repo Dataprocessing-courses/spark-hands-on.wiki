@@ -166,7 +166,7 @@ currentType match {
 try {
   val mean = 10 / 0
 } catch {
-  case java.lang.ArithmeticException => println("Divide by 0 Error")
+  case e: java.lang.ArithmeticException => println("Divide by 0 Error")
 } finally {
   println("I am always called"
 }
