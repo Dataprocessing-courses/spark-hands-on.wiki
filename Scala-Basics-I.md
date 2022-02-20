@@ -146,20 +146,6 @@ while (count > 0) {
 for( i <- 1 to 10) println(i)
 ```
 
-## Matching
-
-```
-val stringType = "String"
-val intType = "Int"
-
-val currentType = ??? // set to String or Int
-currentType match {
-   case "String" => "is a string"
-   case "Int"    => "is an integer"
-   case _        => "is not a known value"
-}
-```
-
 ## Try / Catch / Finally
 
 ```
@@ -176,4 +162,15 @@ Use of java.util.Try/Failure:
 ```
 import java.util._
 val attempt = Try(10/0)
+```
+
+## Matching
+
+```
+val attempt = Try(10/scala.util.Random.nextInt(2))
+
+attempt match {
+   case Success(number) => s"result is $number"
+   case Failure(ex)    => "divide failed"
+}
 ```
