@@ -22,17 +22,6 @@ var b = 1
 b = 2
 ```
 
-## String
-
-String interpolation
-
-[String interpolation](https://docs.scala-lang.org/overviews/core/string-interpolation.html) is very useful:
-```
-val name = "John"
-val hello1 = "hello " + name
-val hello2 = s"hello ${name}"  // this is called string interpolation 
-```
-
 ## Primitive Types
 
 https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
@@ -45,6 +34,17 @@ val long = 10000000000L // Long
 val float = 1f // Float
 val double = 2d // Double
 val t = true // Boolean
+```
+
+## String
+
+String interpolation
+
+[String interpolation](https://docs.scala-lang.org/overviews/core/string-interpolation.html) is very useful:
+```
+val name = "John"
+val hello1 = "hello " + name
+val hello2 = s"hello ${name}"  // this is called string interpolation 
 ```
 
 ## Types
