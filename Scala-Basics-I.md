@@ -119,7 +119,7 @@ val addF4: (Int, Int) => Int = _ + _
 
 ## If / Then / Else
 
-Note that if is an expression, not a statement:
+Note that *if* keyword is an expression, not a statement:
 ```
 val number = 42
 
