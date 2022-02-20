@@ -3,8 +3,9 @@
 When you type an expression, the shell computes and displays the results:
 ```
 1
-1+1
-1+(2*3)
+1 + 1
+3 * 2
+3 * (2 + 1)
 ```
 
 # Value vs variable
@@ -28,19 +29,36 @@ String interpolation
 [String interpolation](https://docs.scala-lang.org/overviews/core/string-interpolation.html) is very useful:
 ```
 val name = "John"
-val message1 = "hello " + name
-val message2 = s"hello ${name}"  // this is called string interpolation 
+val hello1 = "hello " + name
+val hello2 = s"hello ${name}"  // this is called string interpolation 
 ```
 
-# Type 
+# Primitive Types
+
+https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
+
+```
+val byte: Byte = 8 // Byte
+val short: Short = 32000 // Short
+val int = 1000000 // Int
+val long = 10000000000L // Long
+val float = 1f // Float
+val double = 2d // Double
+val t = true // Boolean
+```
+
+# Type
 
 Scala is a typed languages, to see the various types, you can consult the documentation https://docs.scala-lang.org/tour/unified-types.html#:~:text=Scala%20Type%20Hierarchy&text=AnyVal%20represents%20value%20types.,which%20carries%20no%20meaningful%20information.
 
-To define a variable with the associated type: 
+The colon ":" enables defining a variable with the associated type: 
 ```
 val aInt: Int = 1 
 val anotherInt: Int = "q" // will fail, a string cannot be associated to an Int
 ```
+
+![All scala types](https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg)
+source: [https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg](https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg)
 
 # Function
 
