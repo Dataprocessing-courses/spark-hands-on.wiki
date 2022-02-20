@@ -8,7 +8,7 @@ When you type an expression, the shell computes and displays the results:
 3 * (2 + 1)
 ```
 
-# Value vs variable
+# Values / variables
 
 To define a value whose value cannot be changed:
 ```
@@ -22,7 +22,7 @@ var b = 1
 b = 2
 ```
 
-# String
+## String
 
 String interpolation
 
@@ -33,7 +33,7 @@ val hello1 = "hello " + name
 val hello2 = s"hello ${name}"  // this is called string interpolation 
 ```
 
-# Primitive Types
+## Primitive Types
 
 https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
 
@@ -47,7 +47,7 @@ val double = 2d // Double
 val t = true // Boolean
 ```
 
-# Type
+## Types
 
 Scala is a typed languages, to see the various types, you can consult the documentation https://docs.scala-lang.org/tour/unified-types.html
 
@@ -66,7 +66,7 @@ As described in the type hierarchy diagram:
 ![All scala types](https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg)
 source: [https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg](https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg)
 
-# Function
+## Functions
 
 To define a simple function:
 ```
@@ -113,4 +113,61 @@ addF3(1, 2)
 When the function type is known, the special character ’_’ (underscore) can replace the parameter values:
 ```
 val addF4: (Int, Int) => Int = _ + _
+```
+
+# Control Structures
+
+## If / Then / Else
+
+```
+val number = 42
+
+if (42 % 2 == 0) {
+  "is odd"
+} else {
+  "is even"
+}
+```
+
+## While
+
+```
+var count = 2
+
+while (count > 0) {
+  println(count)
+  count = count -1
+}
+```
+
+## For Loop
+
+```
+for( i <- 1 to 10) println(i)
+```
+
+## Matching
+
+```
+val stringType = "String"
+val intType = "Int"
+
+val currentType = ??? // set to String or Int
+currentType match {
+   case "String" => "is a string"
+   case "Int"    => "is an integer"
+   case _        => "is not a known value"
+}
+```
+
+## Try / Catch / Finally
+
+```
+try {
+  val mean = 10 / 0
+} catch {
+  case _ => println("Divide by 0")
+} finally {
+  println("I am always called"
+}
 ```
