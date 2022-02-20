@@ -1,6 +1,13 @@
 Welcome to the spark-hands-on wiki!
 
-Spark/Scala topics:
+Learn Scala Basics:
+* Functions and Control Structures [Scala Basics I](scala-basics-I.md)
+* Objects and classes [Scala Basics II](scala-basics-II.md)
+* Manipulating arrays [Scala Basics ̤III](scala-basics-III.md)
+* Others [Scala Basics IV](scala-basics-IV.md)
+* Scala Data Structures [Scala Basics V](scala-basics-V.md)
+
+ 
 * [Introduction to Scala](basic-scala-I.md)
 * [Using spark-shell](spark-shell.md)
 * [Packaging spark job](jar-package.md)
