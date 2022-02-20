@@ -160,14 +160,15 @@ try {
 
 Use of java.util.Try/Failure:
 ```
-import java.util._
+import java.util.Try
 val attempt = Try(10/0)
 ```
 
 ## Matching
 
 ```
-val attempt = Try(10/scala.util.Random.nextInt(2))
+import java.util.{Try, Success, Failure, Random}
+val attempt = Try(10/Random.nextInt(2))
 
 attempt match {
    case Success(number) => s"result is $number"
