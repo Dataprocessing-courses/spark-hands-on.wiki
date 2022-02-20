@@ -168,6 +168,6 @@ try {
 } catch {
   case e: java.lang.ArithmeticException => println("Divide by 0 Error")
 } finally {
-  println("I am always called"
+  println("I am always called")
 }
 ```
