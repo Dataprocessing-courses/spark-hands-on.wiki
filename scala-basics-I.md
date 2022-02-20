@@ -129,7 +129,7 @@ if (42 % 2 == 0) {
 }
 ```
 
-## While
+## While
 
 ```
 var count = 2
