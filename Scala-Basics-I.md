@@ -172,6 +172,7 @@ try {
 }
 ```
 
+Use of java.util.Try/Failure:
 ```
 import java.util._
 val attempt = Try(10/0)
