@@ -49,13 +49,19 @@ val t = true // Boolean
 
 # Type
 
-Scala is a typed languages, to see the various types, you can consult the documentation https://docs.scala-lang.org/tour/unified-types.html#:~:text=Scala%20Type%20Hierarchy&text=AnyVal%20represents%20value%20types.,which%20carries%20no%20meaningful%20information.
+Scala is a typed languages, to see the various types, you can consult the documentation https://docs.scala-lang.org/tour/unified-types.html
 
 The colon ":" enables defining a variable with the associated type: 
 ```
 val aInt: Int = 1 
 val anotherInt: Int = "q" // will fail, a string cannot be associated to an Int
 ```
+
+Type can be primitive types (Anyval) or reference types (AnyRefs). Type String is a reference type. 
+
+As described in the type hierarchy diagram:
+* *Null* type contains the Null values of all the reference types. 
+* *Nothing* type which is the subtype of all the other types. 
 
 ![All scala types](https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg)
 source: [https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg](https://docs.scala-lang.org/resources/images/tour/unified-types-diagram.svg)
@@ -64,13 +70,49 @@ source: [https://docs.scala-lang.org/resources/images/tour/unified-types-diagram
 
 To define a simple function:
 ```
-def myFunc() = "hello"  // the simplest function
+def myFunc() = "hello"
 ```
 
+In scala 2.12, parenthesis are optional and used to emphasis the function have side effect:
 ```
-val f1 = myFunc
+var counter = 0
+def inc() = {
+   counter = counter + 1
+}
+println(counter)
+inc()
+println(counter)
+``` 
+
+Define parameters and return type: 
 ```
-function value
+def compute(a: Int, b: Int): Int = {
+   a + b
+}
+```
+
+If the block, formed by the statements inside the bracket contains a single expression, then the brackets are optional:
+```
+def add(a: Int, b: Int) = a + b
+```
+
+A function is a thing and can be stored inside a value:
+```
+val h = () => "hello"
+```
+
+When a function is defined without parenthesis, it’s a call by value, the () are optional 
+Parenthesis are used to call a function, it’s different to call a function and reference a function:
+```
+val h = () => "hello"
+h
+h()
+```
+
+By default scala compiler assumes value/variable assignement stores the result of the function call:
+```
+
+
 
 The special character ’_’ can replace the (i: Int) variable:
 ```
