@@ -42,6 +42,27 @@ val aInt: Int = 1
 val anotherInt: Int = "q" // will fail, a string cannot be associated to an Int
 ```
 
+# Function
+
+To define a simple function:
+```
+def myFunc() = "hello"  // the simplest function
+```
+
+```
+val f1 = myFunc
+```
+function value
+
+The special character ’_’ can replace the (i: Int) variable:
+```
+def f1(i: Int) = i * 2
+val f2 = _ * 2
+```
+
+Anonymous function
+
+
 Scala manages automatically conversion of type: 
 ```
 Seq(1, 2, 3).map(_ + "A") // will return Seq("1A", "2A", "3A") which is a Seq[String]
@@ -65,25 +86,6 @@ Note that the method + have the same name for Int and String, but do not do the 
 "A" + "B" // + is the concatenation of Strings
 ```
 
-# Function
-
-To define a simple function:
-```
-def myFunc() = "hello"  // the simplest function
-```
-
-```
-val f1 = myFunc
-```
-function value
-
-The special character ’_’ can replace the (i: Int) variable:
-```
-def f1(i: Int) = i * 2
-val f2 = _ * 2
-```
-
-Anonymous function
 
 # Regular expression
 
