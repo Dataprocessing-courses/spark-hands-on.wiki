@@ -8,7 +8,7 @@ When you type an expression, the shell computes and displays the results:
 3 * (2 + 1)
 ```
 
-# Values, variables & Types
+# Values, variables
 
 To define a value whose value cannot be changed:
 ```
@@ -21,6 +21,10 @@ To define a variable whose value can be changed:
 var b = 1
 b = 2
 ```
+
+# Types
+
+Types can be either Primitive Types or Reference Types.
 
 ## Primitive Types
 
@@ -54,7 +58,7 @@ val tuple2: (Int, String) = (1, "a")
 val i: Int = tuple2._1
 val s: String = tuple2._2
 ```
-## Types
+## More about Types
 
 Scala is a typed languages, to see the various types, you can consult the documentation https://docs.scala-lang.org/tour/unified-types.html
 
