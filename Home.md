@@ -2,7 +2,7 @@ Welcome to the spark-hands-on wiki!
 
 Learn Scala Basics:
 * Expressions, Values / Variables and Types [Scala Basics I](Scala-Basics-I)
-* Functions [Scala Basics II](Scala-Basics-II)
+* Functions, Control Structures [Scala Basics II](Scala-Basics-II)
 * TBD: Objects and classes [Scala Basics III](scala-basics-III)
 * TBD: Manipulating arrays [Scala Basics IV](scala-basics-IV)
 * TBD: Others [Scala Basics IV](scala-basics-IV)
