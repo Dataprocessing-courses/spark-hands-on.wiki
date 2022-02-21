@@ -1,4 +1,4 @@
-# Expression
+# Expressions
 
 When you type an expression, the shell computes and displays the results:
 ```
