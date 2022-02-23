@@ -8,12 +8,12 @@ def myFunc() = "hello"
 In scala 2.12, parenthesis are optional and used to emphasis the function have side effect:
 ```
 var counter = 0
-def inc() = {
-   counter = counter + 1
+def showCounter() = {
+   println(s"counter = $counter")
 }
-println(counter)
-inc()
-println(counter)
+showCounter
+counter = counter + 1
+showCounter
 ``` 
 
 Define parameters and return type: 
